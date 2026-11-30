@@ -19,7 +19,7 @@
             "open_issues": 190,
             "owner": "openai",
             "repo": "whisper",
-            "stars": 113726,
+            "stars": 113841,
             "topics": []
           },
           "first_seen": "2026-08-28T18:49:41.627Z"
@@ -91,7 +91,7 @@
                 "open_issues": 53,
                 "owner": "absadiki",
                 "repo": "pywhispercpp",
-                "stars": 350,
+                "stars": 349,
                 "topics": [
                   "openai-whisper",
                   "whisper-cpp"
@@ -107,11 +107,11 @@
             "id": 541269386,
             "language": "C++",
             "license": "MIT",
-            "last_commit": "2026-11-26T10:14:53Z",
-            "open_issues": 371,
+            "last_commit": "2026-11-30T14:28:28Z",
+            "open_issues": 372,
             "owner": "ggml-org",
             "repo": "whisper.cpp",
-            "stars": 55655,
+            "stars": 55705,
             "topics": [
               "inference",
               "openai",
@@ -136,10 +136,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-11-25T18:03:50Z",
-            "open_issues": 32,
+            "open_issues": 33,
             "owner": "SYSTRAN",
             "repo": "faster-whisper",
-            "stars": 27111,
+            "stars": 27129,
             "topics": [
               "deep-learning",
               "inference",
@@ -284,7 +284,7 @@
             "open_issues": 28,
             "owner": "moonshine-ai",
             "repo": "openai-whisper",
-            "stars": 91,
+            "stars": 92,
             "topics": []
           },
           "first_seen": "2026-08-28T18:49:41.627Z"
@@ -354,7 +354,7 @@
             "open_issues": 232,
             "owner": "m-bain",
             "repo": "whisperX",
-            "stars": 26215,
+            "stars": 26299,
             "topics": [
               "asr",
               "speech",
@@ -378,10 +378,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-11-29T07:32:20Z",
-            "open_issues": 18,
+            "open_issues": 24,
             "owner": "chidiwilliams",
             "repo": "buzz",
-            "stars": 23180,
+            "stars": 23200,
             "topics": [
               "whisper"
             ]
@@ -432,7 +432,7 @@
             "open_issues": 21,
             "owner": "mli",
             "repo": "autocut",
-            "stars": 7863,
+            "stars": 7865,
             "topics": []
           },
           "first_seen": "2026-08-28T18:49:41.627Z"
@@ -551,7 +551,7 @@
             "language": "JavaScript",
             "license": "NOASSERTION",
             "last_commit": "2026-11-18T08:30:13Z",
-            "open_issues": 1,
+            "open_issues": 2,
             "owner": "Blue-B",
             "repo": "WhisperSubTranslate",
             "stars": 868,
@@ -809,10 +809,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-11-28T23:50:34Z",
-            "open_issues": 225,
+            "open_issues": 226,
             "owner": "MSKazemi",
             "repo": "yazses",
-            "stars": 40,
+            "stars": 41,
             "topics": [
               "accessibility",
               "assistive-technology",
@@ -850,7 +850,7 @@
             "id": 1176188387,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-29T14:28:47Z",
+            "last_commit": "2026-11-30T17:49:57Z",
             "open_issues": 0,
             "owner": "Hugo0",
             "repo": "voiceio",
@@ -931,7 +931,7 @@
                 "open_issues": 28,
                 "owner": "moonshine-ai",
                 "repo": "openai-whisper",
-                "stars": 91,
+                "stars": 92,
                 "topics": []
               },
               "first_seen": "2026-08-28T18:49:41.627Z"
@@ -943,7 +943,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T15:42:15.981Z",
+    "last_updated": "2026-11-30T19:29:33.403Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome OpenAI's Whisper",
@@ -952,7 +952,7 @@
       "language": null,
       "license": "CC0-1.0",
       "last_commit": "2026-11-16T06:31:37Z",
-      "open_issues": 41,
+      "open_issues": 42,
       "owner": "ancs21",
       "repo": "awesome-openai-whisper",
       "stars": 110,
